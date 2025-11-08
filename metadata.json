@@ -1,0 +1,8 @@
+
+{
+  "name": "AI Calorie Tracker",
+  "description": "A simple daily calorie tracker that uses AI to estimate calories from food photos. All data is stored locally in your browser.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
